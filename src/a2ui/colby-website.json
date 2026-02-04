@@ -1,0 +1,1128 @@
+{
+  "catalogId": "colby-website-v1",
+  "surfaces": {
+    "main": {
+      "rootId": "page-container"
+    }
+  },
+  "components": [
+    {
+      "id": "page-container",
+      "componentType": "Column",
+      "properties": {
+        "gap": "0",
+        "fullWidth": true
+      },
+      "children": ["navigation", "hero-section", "features-section", "how-it-works-section", "integrations-section", "testimonials-section", "cta-section", "footer"]
+    },
+
+    {
+      "id": "navigation",
+      "componentType": "Row",
+      "properties": {
+        "padding": "16px 40px",
+        "justifyContent": "space-between",
+        "alignItems": "center",
+        "backgroundColor": "#ffffff",
+        "borderBottom": "1px solid #e5e7eb",
+        "position": "sticky",
+        "top": "0",
+        "zIndex": "100"
+      },
+      "children": ["nav-logo", "nav-links", "nav-cta"]
+    },
+    {
+      "id": "nav-logo",
+      "componentType": "Text",
+      "properties": {
+        "value": "Colby",
+        "variant": "h5",
+        "fontWeight": "bold",
+        "color": "#1a1a2e"
+      }
+    },
+    {
+      "id": "nav-links",
+      "componentType": "Row",
+      "properties": {
+        "gap": "32px"
+      },
+      "children": ["nav-link-features", "nav-link-how", "nav-link-pricing", "nav-link-blog"]
+    },
+    {
+      "id": "nav-link-features",
+      "componentType": "Button",
+      "properties": {
+        "label": "Features",
+        "variant": "text",
+        "href": "#features"
+      }
+    },
+    {
+      "id": "nav-link-how",
+      "componentType": "Button",
+      "properties": {
+        "label": "How It Works",
+        "variant": "text",
+        "href": "#how-it-works"
+      }
+    },
+    {
+      "id": "nav-link-pricing",
+      "componentType": "Button",
+      "properties": {
+        "label": "Pricing",
+        "variant": "text",
+        "href": "#pricing"
+      }
+    },
+    {
+      "id": "nav-link-blog",
+      "componentType": "Button",
+      "properties": {
+        "label": "Blog",
+        "variant": "text",
+        "href": "/blog"
+      }
+    },
+    {
+      "id": "nav-cta",
+      "componentType": "Button",
+      "properties": {
+        "label": "Start Free Trial",
+        "variant": "primary",
+        "href": "#signup"
+      }
+    },
+
+    {
+      "id": "hero-section",
+      "componentType": "Column",
+      "properties": {
+        "padding": "80px 40px",
+        "alignItems": "center",
+        "textAlign": "center",
+        "backgroundColor": "#f8fafc",
+        "backgroundImage": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)"
+      },
+      "children": ["hero-badge", "hero-title", "hero-subtitle", "hero-cta-row", "hero-stats"]
+    },
+    {
+      "id": "hero-badge",
+      "componentType": "Text",
+      "properties": {
+        "value": "Your AI Sales Analyst",
+        "variant": "caption",
+        "backgroundColor": "rgba(255,255,255,0.2)",
+        "padding": "8px 16px",
+        "borderRadius": "20px",
+        "color": "#ffffff"
+      }
+    },
+    {
+      "id": "hero-title",
+      "componentType": "Text",
+      "properties": {
+        "value": "The Smartest Analyst on Your Sales Team",
+        "variant": "h1",
+        "color": "#ffffff",
+        "marginTop": "24px",
+        "maxWidth": "800px"
+      }
+    },
+    {
+      "id": "hero-subtitle",
+      "componentType": "Text",
+      "properties": {
+        "value": "Colby uses AI to research prospects and enter data into Salesforce. Generate reports, log activities, and answer questions using voice or text - so you can focus on what matters: selling.",
+        "variant": "body1",
+        "color": "rgba(255,255,255,0.9)",
+        "marginTop": "16px",
+        "maxWidth": "600px"
+      }
+    },
+    {
+      "id": "hero-cta-row",
+      "componentType": "Row",
+      "properties": {
+        "gap": "16px",
+        "marginTop": "32px"
+      },
+      "children": ["hero-cta-primary", "hero-cta-secondary"]
+    },
+    {
+      "id": "hero-cta-primary",
+      "componentType": "Button",
+      "properties": {
+        "label": "Start Free Trial",
+        "variant": "primary",
+        "size": "large",
+        "backgroundColor": "#ffffff",
+        "color": "#667eea"
+      }
+    },
+    {
+      "id": "hero-cta-secondary",
+      "componentType": "Button",
+      "properties": {
+        "label": "Watch Demo",
+        "variant": "outline",
+        "size": "large",
+        "borderColor": "#ffffff",
+        "color": "#ffffff"
+      }
+    },
+    {
+      "id": "hero-stats",
+      "componentType": "Row",
+      "properties": {
+        "gap": "48px",
+        "marginTop": "64px"
+      },
+      "children": ["stat-time-saved", "stat-research-time", "stat-productivity"]
+    },
+    {
+      "id": "stat-time-saved",
+      "componentType": "Column",
+      "properties": {
+        "alignItems": "center"
+      },
+      "children": ["stat-time-saved-value", "stat-time-saved-label"]
+    },
+    {
+      "id": "stat-time-saved-value",
+      "componentType": "Text",
+      "properties": {
+        "value": "30%",
+        "variant": "h2",
+        "color": "#ffffff",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "stat-time-saved-label",
+      "componentType": "Text",
+      "properties": {
+        "value": "Time Saved",
+        "variant": "body2",
+        "color": "rgba(255,255,255,0.8)"
+      }
+    },
+    {
+      "id": "stat-research-time",
+      "componentType": "Column",
+      "properties": {
+        "alignItems": "center"
+      },
+      "children": ["stat-research-time-value", "stat-research-time-label"]
+    },
+    {
+      "id": "stat-research-time-value",
+      "componentType": "Text",
+      "properties": {
+        "value": "60%",
+        "variant": "h2",
+        "color": "#ffffff",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "stat-research-time-label",
+      "componentType": "Text",
+      "properties": {
+        "value": "Faster Research",
+        "variant": "body2",
+        "color": "rgba(255,255,255,0.8)"
+      }
+    },
+    {
+      "id": "stat-productivity",
+      "componentType": "Column",
+      "properties": {
+        "alignItems": "center"
+      },
+      "children": ["stat-productivity-value", "stat-productivity-label"]
+    },
+    {
+      "id": "stat-productivity-value",
+      "componentType": "Text",
+      "properties": {
+        "value": "83%",
+        "variant": "h2",
+        "color": "#ffffff",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "stat-productivity-label",
+      "componentType": "Text",
+      "properties": {
+        "value": "Report Higher Productivity",
+        "variant": "body2",
+        "color": "rgba(255,255,255,0.8)"
+      }
+    },
+
+    {
+      "id": "features-section",
+      "componentType": "Column",
+      "properties": {
+        "id": "features",
+        "padding": "80px 40px",
+        "alignItems": "center",
+        "backgroundColor": "#ffffff"
+      },
+      "children": ["features-header", "features-grid"]
+    },
+    {
+      "id": "features-header",
+      "componentType": "Column",
+      "properties": {
+        "alignItems": "center",
+        "textAlign": "center",
+        "marginBottom": "48px"
+      },
+      "children": ["features-title", "features-subtitle"]
+    },
+    {
+      "id": "features-title",
+      "componentType": "Text",
+      "properties": {
+        "value": "Everything You Need to Sell Smarter",
+        "variant": "h2",
+        "color": "#1a1a2e"
+      }
+    },
+    {
+      "id": "features-subtitle",
+      "componentType": "Text",
+      "properties": {
+        "value": "Colby eliminates the friction between you and your CRM, so you can focus on closing deals.",
+        "variant": "body1",
+        "color": "#6b7280",
+        "marginTop": "16px",
+        "maxWidth": "600px"
+      }
+    },
+    {
+      "id": "features-grid",
+      "componentType": "Row",
+      "properties": {
+        "gap": "32px",
+        "flexWrap": "wrap",
+        "justifyContent": "center",
+        "maxWidth": "1200px"
+      },
+      "children": ["feature-voice", "feature-research", "feature-reports", "feature-bulk", "feature-smart-mapping", "feature-security"]
+    },
+    {
+      "id": "feature-voice",
+      "componentType": "Card",
+      "properties": {
+        "padding": "32px",
+        "width": "350px",
+        "borderRadius": "16px",
+        "boxShadow": "0 4px 6px rgba(0,0,0,0.05)"
+      },
+      "children": ["feature-voice-icon", "feature-voice-title", "feature-voice-desc"]
+    },
+    {
+      "id": "feature-voice-icon",
+      "componentType": "Icon",
+      "properties": {
+        "name": "microphone",
+        "size": "48px",
+        "color": "#667eea"
+      }
+    },
+    {
+      "id": "feature-voice-title",
+      "componentType": "Text",
+      "properties": {
+        "value": "Voice-to-Salesforce",
+        "variant": "h5",
+        "marginTop": "16px",
+        "color": "#1a1a2e"
+      }
+    },
+    {
+      "id": "feature-voice-desc",
+      "componentType": "Text",
+      "properties": {
+        "value": "Dictate updates directly to Colby. Create opportunities, log follow-ups, add meeting notes, and set reminders - all with your voice.",
+        "variant": "body2",
+        "marginTop": "8px",
+        "color": "#6b7280"
+      }
+    },
+    {
+      "id": "feature-research",
+      "componentType": "Card",
+      "properties": {
+        "padding": "32px",
+        "width": "350px",
+        "borderRadius": "16px",
+        "boxShadow": "0 4px 6px rgba(0,0,0,0.05)"
+      },
+      "children": ["feature-research-icon", "feature-research-title", "feature-research-desc"]
+    },
+    {
+      "id": "feature-research-icon",
+      "componentType": "Icon",
+      "properties": {
+        "name": "search",
+        "size": "48px",
+        "color": "#667eea"
+      }
+    },
+    {
+      "id": "feature-research-title",
+      "componentType": "Text",
+      "properties": {
+        "value": "Intelligent Research",
+        "variant": "h5",
+        "marginTop": "16px",
+        "color": "#1a1a2e"
+      }
+    },
+    {
+      "id": "feature-research-desc",
+      "componentType": "Text",
+      "properties": {
+        "value": "Automate pre-meeting research. Colby gathers insights from the web and verifies data against external sources like BrokerCheck and public reports.",
+        "variant": "body2",
+        "marginTop": "8px",
+        "color": "#6b7280"
+      }
+    },
+    {
+      "id": "feature-reports",
+      "componentType": "Card",
+      "properties": {
+        "padding": "32px",
+        "width": "350px",
+        "borderRadius": "16px",
+        "boxShadow": "0 4px 6px rgba(0,0,0,0.05)"
+      },
+      "children": ["feature-reports-icon", "feature-reports-title", "feature-reports-desc"]
+    },
+    {
+      "id": "feature-reports-icon",
+      "componentType": "Icon",
+      "properties": {
+        "name": "chart-bar",
+        "size": "48px",
+        "color": "#667eea"
+      }
+    },
+    {
+      "id": "feature-reports-title",
+      "componentType": "Text",
+      "properties": {
+        "value": "Instant Granular Reports",
+        "variant": "h5",
+        "marginTop": "16px",
+        "color": "#1a1a2e"
+      }
+    },
+    {
+      "id": "feature-reports-desc",
+      "componentType": "Text",
+      "properties": {
+        "value": "Generate complex pipeline reports with a single prompt. Get the insights you need without building custom Salesforce reports.",
+        "variant": "body2",
+        "marginTop": "8px",
+        "color": "#6b7280"
+      }
+    },
+    {
+      "id": "feature-bulk",
+      "componentType": "Card",
+      "properties": {
+        "padding": "32px",
+        "width": "350px",
+        "borderRadius": "16px",
+        "boxShadow": "0 4px 6px rgba(0,0,0,0.05)"
+      },
+      "children": ["feature-bulk-icon", "feature-bulk-title", "feature-bulk-desc"]
+    },
+    {
+      "id": "feature-bulk-icon",
+      "componentType": "Icon",
+      "properties": {
+        "name": "lightning-bolt",
+        "size": "48px",
+        "color": "#667eea"
+      }
+    },
+    {
+      "id": "feature-bulk-title",
+      "componentType": "Text",
+      "properties": {
+        "value": "Bulk Lead Creation",
+        "variant": "h5",
+        "marginTop": "16px",
+        "color": "#1a1a2e"
+      }
+    },
+    {
+      "id": "feature-bulk-desc",
+      "componentType": "Text",
+      "properties": {
+        "value": "Research and add potential leads in bulk. Colby handles data validation and enrichment automatically, cutting research time by 60%.",
+        "variant": "body2",
+        "marginTop": "8px",
+        "color": "#6b7280"
+      }
+    },
+    {
+      "id": "feature-smart-mapping",
+      "componentType": "Card",
+      "properties": {
+        "padding": "32px",
+        "width": "350px",
+        "borderRadius": "16px",
+        "boxShadow": "0 4px 6px rgba(0,0,0,0.05)"
+      },
+      "children": ["feature-smart-mapping-icon", "feature-smart-mapping-title", "feature-smart-mapping-desc"]
+    },
+    {
+      "id": "feature-smart-mapping-icon",
+      "componentType": "Icon",
+      "properties": {
+        "name": "puzzle",
+        "size": "48px",
+        "color": "#667eea"
+      }
+    },
+    {
+      "id": "feature-smart-mapping-title",
+      "componentType": "Text",
+      "properties": {
+        "value": "Intelligent Field Mapping",
+        "variant": "h5",
+        "marginTop": "16px",
+        "color": "#1a1a2e"
+      }
+    },
+    {
+      "id": "feature-smart-mapping-desc",
+      "componentType": "Text",
+      "properties": {
+        "value": "Colby learns your Salesforce structure. It knows '$75,000' goes in Amount, 'end of Q3' populates Close Date, and 'demo next Tuesday' creates an event.",
+        "variant": "body2",
+        "marginTop": "8px",
+        "color": "#6b7280"
+      }
+    },
+    {
+      "id": "feature-security",
+      "componentType": "Card",
+      "properties": {
+        "padding": "32px",
+        "width": "350px",
+        "borderRadius": "16px",
+        "boxShadow": "0 4px 6px rgba(0,0,0,0.05)"
+      },
+      "children": ["feature-security-icon", "feature-security-title", "feature-security-desc"]
+    },
+    {
+      "id": "feature-security-icon",
+      "componentType": "Icon",
+      "properties": {
+        "name": "shield-check",
+        "size": "48px",
+        "color": "#667eea"
+      }
+    },
+    {
+      "id": "feature-security-title",
+      "componentType": "Text",
+      "properties": {
+        "value": "Enterprise Security",
+        "variant": "h5",
+        "marginTop": "16px",
+        "color": "#1a1a2e"
+      }
+    },
+    {
+      "id": "feature-security-desc",
+      "componentType": "Text",
+      "properties": {
+        "value": "Built on Google Cloud with encryption at rest and in transit. All data is deleted after each session. Pursuing SOC II and GDPR compliance.",
+        "variant": "body2",
+        "marginTop": "8px",
+        "color": "#6b7280"
+      }
+    },
+
+    {
+      "id": "how-it-works-section",
+      "componentType": "Column",
+      "properties": {
+        "id": "how-it-works",
+        "padding": "80px 40px",
+        "alignItems": "center",
+        "backgroundColor": "#f8fafc"
+      },
+      "children": ["how-header", "how-steps"]
+    },
+    {
+      "id": "how-header",
+      "componentType": "Column",
+      "properties": {
+        "alignItems": "center",
+        "textAlign": "center",
+        "marginBottom": "48px"
+      },
+      "children": ["how-title", "how-subtitle"]
+    },
+    {
+      "id": "how-title",
+      "componentType": "Text",
+      "properties": {
+        "value": "Get Started in Minutes",
+        "variant": "h2",
+        "color": "#1a1a2e"
+      }
+    },
+    {
+      "id": "how-subtitle",
+      "componentType": "Text",
+      "properties": {
+        "value": "Colby is a Chrome extension that integrates seamlessly with your Salesforce workflow.",
+        "variant": "body1",
+        "color": "#6b7280",
+        "marginTop": "16px"
+      }
+    },
+    {
+      "id": "how-steps",
+      "componentType": "Row",
+      "properties": {
+        "gap": "32px",
+        "justifyContent": "center",
+        "maxWidth": "1000px"
+      },
+      "children": ["step-1", "step-2", "step-3"]
+    },
+    {
+      "id": "step-1",
+      "componentType": "Column",
+      "properties": {
+        "alignItems": "center",
+        "textAlign": "center",
+        "width": "280px"
+      },
+      "children": ["step-1-number", "step-1-title", "step-1-desc"]
+    },
+    {
+      "id": "step-1-number",
+      "componentType": "Text",
+      "properties": {
+        "value": "1",
+        "variant": "h3",
+        "backgroundColor": "#667eea",
+        "color": "#ffffff",
+        "width": "48px",
+        "height": "48px",
+        "borderRadius": "50%",
+        "lineHeight": "48px"
+      }
+    },
+    {
+      "id": "step-1-title",
+      "componentType": "Text",
+      "properties": {
+        "value": "Install the Extension",
+        "variant": "h5",
+        "marginTop": "16px",
+        "color": "#1a1a2e"
+      }
+    },
+    {
+      "id": "step-1-desc",
+      "componentType": "Text",
+      "properties": {
+        "value": "Add Colby to Chrome in one click. No complex integrations or IT setup required.",
+        "variant": "body2",
+        "marginTop": "8px",
+        "color": "#6b7280"
+      }
+    },
+    {
+      "id": "step-2",
+      "componentType": "Column",
+      "properties": {
+        "alignItems": "center",
+        "textAlign": "center",
+        "width": "280px"
+      },
+      "children": ["step-2-number", "step-2-title", "step-2-desc"]
+    },
+    {
+      "id": "step-2-number",
+      "componentType": "Text",
+      "properties": {
+        "value": "2",
+        "variant": "h3",
+        "backgroundColor": "#667eea",
+        "color": "#ffffff",
+        "width": "48px",
+        "height": "48px",
+        "borderRadius": "50%",
+        "lineHeight": "48px"
+      }
+    },
+    {
+      "id": "step-2-title",
+      "componentType": "Text",
+      "properties": {
+        "value": "Connect to Salesforce",
+        "variant": "h5",
+        "marginTop": "16px",
+        "color": "#1a1a2e"
+      }
+    },
+    {
+      "id": "step-2-desc",
+      "componentType": "Text",
+      "properties": {
+        "value": "Colby learns your Salesforce structure and respects your existing permissions.",
+        "variant": "body2",
+        "marginTop": "8px",
+        "color": "#6b7280"
+      }
+    },
+    {
+      "id": "step-3",
+      "componentType": "Column",
+      "properties": {
+        "alignItems": "center",
+        "textAlign": "center",
+        "width": "280px"
+      },
+      "children": ["step-3-number", "step-3-title", "step-3-desc"]
+    },
+    {
+      "id": "step-3-number",
+      "componentType": "Text",
+      "properties": {
+        "value": "3",
+        "variant": "h3",
+        "backgroundColor": "#667eea",
+        "color": "#ffffff",
+        "width": "48px",
+        "height": "48px",
+        "borderRadius": "50%",
+        "lineHeight": "48px"
+      }
+    },
+    {
+      "id": "step-3-title",
+      "componentType": "Text",
+      "properties": {
+        "value": "Start Talking",
+        "variant": "h5",
+        "marginTop": "16px",
+        "color": "#1a1a2e"
+      }
+    },
+    {
+      "id": "step-3-desc",
+      "componentType": "Text",
+      "properties": {
+        "value": "Use voice or text to update records, research prospects, and generate reports instantly.",
+        "variant": "body2",
+        "marginTop": "8px",
+        "color": "#6b7280"
+      }
+    },
+
+    {
+      "id": "integrations-section",
+      "componentType": "Column",
+      "properties": {
+        "padding": "80px 40px",
+        "alignItems": "center",
+        "backgroundColor": "#ffffff"
+      },
+      "children": ["integrations-header", "integrations-logos"]
+    },
+    {
+      "id": "integrations-header",
+      "componentType": "Column",
+      "properties": {
+        "alignItems": "center",
+        "textAlign": "center",
+        "marginBottom": "48px"
+      },
+      "children": ["integrations-title", "integrations-subtitle"]
+    },
+    {
+      "id": "integrations-title",
+      "componentType": "Text",
+      "properties": {
+        "value": "Built for Your Stack",
+        "variant": "h2",
+        "color": "#1a1a2e"
+      }
+    },
+    {
+      "id": "integrations-subtitle",
+      "componentType": "Text",
+      "properties": {
+        "value": "Colby integrates with the tools you already use.",
+        "variant": "body1",
+        "color": "#6b7280",
+        "marginTop": "16px"
+      }
+    },
+    {
+      "id": "integrations-logos",
+      "componentType": "Row",
+      "properties": {
+        "gap": "48px",
+        "justifyContent": "center",
+        "alignItems": "center"
+      },
+      "children": ["logo-salesforce", "logo-chrome", "logo-excel", "logo-google-cloud"]
+    },
+    {
+      "id": "logo-salesforce",
+      "componentType": "Image",
+      "properties": {
+        "src": "/images/salesforce-logo.svg",
+        "alt": "Salesforce",
+        "height": "40px"
+      }
+    },
+    {
+      "id": "logo-chrome",
+      "componentType": "Image",
+      "properties": {
+        "src": "/images/chrome-logo.svg",
+        "alt": "Google Chrome",
+        "height": "40px"
+      }
+    },
+    {
+      "id": "logo-excel",
+      "componentType": "Image",
+      "properties": {
+        "src": "/images/excel-logo.svg",
+        "alt": "Microsoft Excel",
+        "height": "40px"
+      }
+    },
+    {
+      "id": "logo-google-cloud",
+      "componentType": "Image",
+      "properties": {
+        "src": "/images/google-cloud-logo.svg",
+        "alt": "Google Cloud",
+        "height": "40px"
+      }
+    },
+
+    {
+      "id": "testimonials-section",
+      "componentType": "Column",
+      "properties": {
+        "padding": "80px 40px",
+        "alignItems": "center",
+        "backgroundColor": "#f8fafc"
+      },
+      "children": ["testimonials-header", "testimonials-placeholder"]
+    },
+    {
+      "id": "testimonials-header",
+      "componentType": "Text",
+      "properties": {
+        "value": "Trusted by Sales Teams",
+        "variant": "h2",
+        "color": "#1a1a2e"
+      }
+    },
+    {
+      "id": "testimonials-placeholder",
+      "componentType": "Text",
+      "properties": {
+        "value": "[CONTENT NEEDED: Customer testimonials and case studies]",
+        "variant": "body1",
+        "color": "#9ca3af",
+        "marginTop": "24px",
+        "fontStyle": "italic"
+      }
+    },
+
+    {
+      "id": "cta-section",
+      "componentType": "Column",
+      "properties": {
+        "padding": "80px 40px",
+        "alignItems": "center",
+        "textAlign": "center",
+        "backgroundColor": "#1a1a2e"
+      },
+      "children": ["cta-title", "cta-subtitle", "cta-button"]
+    },
+    {
+      "id": "cta-title",
+      "componentType": "Text",
+      "properties": {
+        "value": "Ready to Sell Smarter?",
+        "variant": "h2",
+        "color": "#ffffff"
+      }
+    },
+    {
+      "id": "cta-subtitle",
+      "componentType": "Text",
+      "properties": {
+        "value": "Join sales teams saving 30% of their time with Colby.",
+        "variant": "body1",
+        "color": "rgba(255,255,255,0.8)",
+        "marginTop": "16px"
+      }
+    },
+    {
+      "id": "cta-button",
+      "componentType": "Button",
+      "properties": {
+        "label": "Start Your Free Trial",
+        "variant": "primary",
+        "size": "large",
+        "marginTop": "32px",
+        "backgroundColor": "#667eea"
+      }
+    },
+
+    {
+      "id": "footer",
+      "componentType": "Row",
+      "properties": {
+        "padding": "40px",
+        "justifyContent": "space-between",
+        "backgroundColor": "#0f0f1a",
+        "flexWrap": "wrap"
+      },
+      "children": ["footer-brand", "footer-links", "footer-social"]
+    },
+    {
+      "id": "footer-brand",
+      "componentType": "Column",
+      "properties": {
+        "maxWidth": "300px"
+      },
+      "children": ["footer-logo", "footer-tagline"]
+    },
+    {
+      "id": "footer-logo",
+      "componentType": "Text",
+      "properties": {
+        "value": "Colby",
+        "variant": "h5",
+        "color": "#ffffff",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "footer-tagline",
+      "componentType": "Text",
+      "properties": {
+        "value": "Your AI Sales Analyst. Built for mid-sized sales teams on Salesforce.",
+        "variant": "body2",
+        "color": "rgba(255,255,255,0.6)",
+        "marginTop": "8px"
+      }
+    },
+    {
+      "id": "footer-links",
+      "componentType": "Row",
+      "properties": {
+        "gap": "48px"
+      },
+      "children": ["footer-col-product", "footer-col-company", "footer-col-legal"]
+    },
+    {
+      "id": "footer-col-product",
+      "componentType": "Column",
+      "properties": {
+        "gap": "12px"
+      },
+      "children": ["footer-product-title", "footer-link-features", "footer-link-pricing", "footer-link-blog"]
+    },
+    {
+      "id": "footer-product-title",
+      "componentType": "Text",
+      "properties": {
+        "value": "Product",
+        "variant": "body2",
+        "color": "#ffffff",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "footer-link-features",
+      "componentType": "Button",
+      "properties": {
+        "label": "Features",
+        "variant": "text",
+        "color": "rgba(255,255,255,0.6)"
+      }
+    },
+    {
+      "id": "footer-link-pricing",
+      "componentType": "Button",
+      "properties": {
+        "label": "Pricing",
+        "variant": "text",
+        "color": "rgba(255,255,255,0.6)"
+      }
+    },
+    {
+      "id": "footer-link-blog",
+      "componentType": "Button",
+      "properties": {
+        "label": "Blog",
+        "variant": "text",
+        "color": "rgba(255,255,255,0.6)"
+      }
+    },
+    {
+      "id": "footer-col-company",
+      "componentType": "Column",
+      "properties": {
+        "gap": "12px"
+      },
+      "children": ["footer-company-title", "footer-link-about", "footer-link-contact", "footer-link-careers"]
+    },
+    {
+      "id": "footer-company-title",
+      "componentType": "Text",
+      "properties": {
+        "value": "Company",
+        "variant": "body2",
+        "color": "#ffffff",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "footer-link-about",
+      "componentType": "Button",
+      "properties": {
+        "label": "About",
+        "variant": "text",
+        "color": "rgba(255,255,255,0.6)"
+      }
+    },
+    {
+      "id": "footer-link-contact",
+      "componentType": "Button",
+      "properties": {
+        "label": "Contact",
+        "variant": "text",
+        "color": "rgba(255,255,255,0.6)"
+      }
+    },
+    {
+      "id": "footer-link-careers",
+      "componentType": "Button",
+      "properties": {
+        "label": "Careers",
+        "variant": "text",
+        "color": "rgba(255,255,255,0.6)"
+      }
+    },
+    {
+      "id": "footer-col-legal",
+      "componentType": "Column",
+      "properties": {
+        "gap": "12px"
+      },
+      "children": ["footer-legal-title", "footer-link-privacy", "footer-link-terms", "footer-link-security"]
+    },
+    {
+      "id": "footer-legal-title",
+      "componentType": "Text",
+      "properties": {
+        "value": "Legal",
+        "variant": "body2",
+        "color": "#ffffff",
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "id": "footer-link-privacy",
+      "componentType": "Button",
+      "properties": {
+        "label": "Privacy Policy",
+        "variant": "text",
+        "color": "rgba(255,255,255,0.6)"
+      }
+    },
+    {
+      "id": "footer-link-terms",
+      "componentType": "Button",
+      "properties": {
+        "label": "Terms of Service",
+        "variant": "text",
+        "color": "rgba(255,255,255,0.6)"
+      }
+    },
+    {
+      "id": "footer-link-security",
+      "componentType": "Button",
+      "properties": {
+        "label": "Security",
+        "variant": "text",
+        "color": "rgba(255,255,255,0.6)"
+      }
+    },
+    {
+      "id": "footer-social",
+      "componentType": "Row",
+      "properties": {
+        "gap": "16px",
+        "alignItems": "center"
+      },
+      "children": ["social-linkedin", "social-twitter"]
+    },
+    {
+      "id": "social-linkedin",
+      "componentType": "Button",
+      "properties": {
+        "icon": "linkedin",
+        "variant": "icon",
+        "href": "https://linkedin.com/company/getcolby",
+        "color": "rgba(255,255,255,0.6)"
+      }
+    },
+    {
+      "id": "social-twitter",
+      "componentType": "Button",
+      "properties": {
+        "icon": "twitter",
+        "variant": "icon",
+        "href": "#",
+        "color": "rgba(255,255,255,0.6)"
+      }
+    }
+  ],
+  "dataModel": {
+    "company": {
+      "name": "Colby",
+      "tagline": "Your AI Sales Analyst",
+      "description": "Colby uses AI to research prospects and enter data into Salesforce.",
+      "founded": 2025,
+      "location": "San Francisco, California",
+      "size": "2-10 employees"
+    },
+    "stats": {
+      "timeSaved": "30%",
+      "researchTimeSaved": "60%",
+      "productivityIncrease": "83%"
+    }
+  }
+}

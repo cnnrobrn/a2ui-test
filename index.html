@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Colby - Your AI Sales Analyst</title>
+  <meta name="description" content="Colby uses AI to research prospects and enter data into Salesforce. Save 30% of your time with voice and text commands.">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Colby - Your AI Sales Analyst">
+  <meta property="og:description" content="The smartest analyst on your sales team. Research prospects and enter data into Salesforce using voice or text.">
+  <meta property="og:type" content="website">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      background-color: #ffffff;
+      color: #1a1a2e;
+      line-height: 1.6;
+    }
+
+    a2ui-renderer {
+      display: block;
+      width: 100%;
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 768px) {
+      h1 {
+        font-size: 2.5rem !important;
+      }
+      h2 {
+        font-size: 2rem !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a2ui-renderer></a2ui-renderer>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
